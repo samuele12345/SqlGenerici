@@ -1,0 +1,4 @@
+nel terminale:
+
+1. npm i pg
+2. npm i expressnpm i express

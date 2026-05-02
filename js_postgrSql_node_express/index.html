@@ -1,0 +1,42 @@
+<!--
+  File: index.html
+  Descrizione: Pagina HTML del frontend per il progetto Node/Express/PostgreSQL.
+               Contiene un form con 3 campi (id, nome, età) per inserire
+               un record nella tabella tableprova tramite l'endpoint POST /postData.
+               Carica client.js (con defer) per gestire il submit via fetch.
+  Dipende da: client.js (logica fetch), styles.css (stile)
+  Servito da: Express tramite express.static() su http://localhost:3000
+-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>APICall</title>
+        <link href="styles.css" rel="stylesheet">
+        <script src="client.js" defer></script>
+    </head>
+
+    <body>
+        <div class="div-form">
+            <form>
+                <div class="div-form" id="e-mail-div">
+                    <label for="inp-id">id:</label>
+                    <input id="inp-id" type="text">
+                </div>
+
+                <div class="div-form" id="n-utent-div">
+                    <label for="inp-ut">Nome:</label>
+                    <input id="inp-ut" type="text">
+                </div>
+
+                <div class="div-form" id="pass">
+                    <label for="inp-eta">Età:</label>
+                    <input id="inp-eta" type="text">
+                </div>
+
+                <button id="but" type="submit"> Submit</button>
+            </form>
+        </div>
+    </body>
+</html>
