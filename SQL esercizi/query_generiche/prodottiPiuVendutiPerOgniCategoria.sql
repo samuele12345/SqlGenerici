@@ -16,6 +16,11 @@ GROUP BY pr.id
 SELECT * FROM order_items
 */
 
+/* Qui sales è la CTE: esiste solo durante questa query.  
+CTE sta per Common Table Expression: sottoquery nominata che 
+si definisce con WITH all’inizio della query, per rendere l'SQL più leggibile 
+e riusabile dentro quella singola istruzione.*/
+
 WITH sales AS (
 	SELECT pr.id, pr.name, pr.category,
 	SUM(oi.quantity) AS tot
