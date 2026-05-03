@@ -119,6 +119,19 @@ Contiene query isolate per esercitarsi su:
 - `UPDATE`, `DELETE`, `CASE WHEN THEN`
 - `UNION`, `EXCEPT`, `ORDER BY`, `ALTER TABLE`
 
+#### Aggiornamenti recenti (`query_generiche`)
+Nuovi file aggiunti e annotati con commenti didattici:
+- `createTableConstraint.sql`: DDL con vincoli (PK/FK/CHECK) e note su ordine di esecuzione.
+- `es4_createTable.sql`: variante DDL per esercizio 4.
+- `es4_insert.sql`: popolamento dati di test (users, orders, products, order_items).
+- `in-ExistsOrdini2024.sql`: confronto pratico tra filtro con `IN` e versione correlata con `EXISTS`.
+- `notExistsProdottiMaiAcquistati.sql`: anti-join con `NOT EXISTS` per prodotti mai acquistati.
+- `prodottiPiuVendutiPerOgniCategoria.sql`: CTE + massimo per categoria (gestisce ex aequo).
+- `tuttiProdottiConNUtenteNprodCatecoriaProdId.sql`: join multiplo utente-ordine-prodotto.
+- `updateOrder_date.sql`: update mirati su date ordine con select di verifica.
+- `utConTuttiCostOrdSopraLaMediaCostiOrd.sql`: query avanzata su medie e confronto con media globale.
+- `utConTuttiIProdTech.sql`: doppio `NOT EXISTS` per utenti che hanno acquistato tutti i prodotti tech.
+
 ### Note importanti
 - Alcuni file sono volutamente didattici e includono query commentate o esempi con errori da correggere.
 - Alcuni contenuti (es. `postman.txt`, password in `db.js`) andrebbero esternalizzati in variabili ambiente in un progetto reale.
@@ -244,6 +257,19 @@ Contains standalone queries to practice:
 - `NOT EXISTS`, `NOT IN`, alias-based subqueries
 - `UPDATE`, `DELETE`, `CASE WHEN THEN`
 - `UNION`, `EXCEPT`, `ORDER BY`, `ALTER TABLE`
+
+#### Recent updates (`query_generiche`)
+New files added and documented with educational comments:
+- `createTableConstraint.sql`: DDL with constraints (PK/FK/CHECK) and execution-order notes.
+- `es4_createTable.sql`: DDL variant for exercise 4.
+- `es4_insert.sql`: seed data for users, orders, products, and order_items.
+- `in-ExistsOrdini2024.sql`: practical comparison between `IN` filtering and correlated `EXISTS`.
+- `notExistsProdottiMaiAcquistati.sql`: anti-join pattern using `NOT EXISTS`.
+- `prodottiPiuVendutiPerOgniCategoria.sql`: CTE + max-per-category logic (including ties).
+- `tuttiProdottiConNUtenteNprodCatecoriaProdId.sql`: multi-join user-order-product listing.
+- `updateOrder_date.sql`: targeted order-date updates with verification query.
+- `utConTuttiCostOrdSopraLaMediaCostiOrd.sql`: advanced averages query vs global average.
+- `utConTuttiIProdTech.sql`: double `NOT EXISTS` for users who bought all tech products.
 
 ### Important notes
 - Some files are intentionally educational and include commented queries or examples to fix.
